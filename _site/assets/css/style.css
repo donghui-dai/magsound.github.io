@@ -347,8 +347,6 @@ a:hover { text-decoration: underline; }
 
 .logo-img { height: 40px; width: auto; max-width: 200px; object-fit: contain; }
 
-.comp-logo-img { filter: brightness(0) invert(1); opacity: 0.9; }
-
 @media screen and (max-width: 42em) { .header-buttons { flex-direction: column; }
   .logo-img { height: 28px; } }
 /* Responsive 50% width video block centered */

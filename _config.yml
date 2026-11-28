@@ -1,7 +1,7 @@
 theme: jekyll-theme-cayman
-title: Magnetic Interference Induced Inaudible Voice Attacks and Defenses on Smart Assistants
-description: Donghui Dai, Department of Computing, The Hong Kong Polytechnic University
+title: Characterizing and Defending Against Inaudible Voice Injection Attacks via Magnetic Interference
+description: Donghui Dai, School of Computer Science and Technology, Tongji University
 titles_from_headings:
   enabled: false
+tongji_logo_url: assets/images/tongji-logo.png
 polyu_logo_url: assets/images/polyu-logo.png
-polyu_comp_logo_url: assets/images/polyu-comp-logo.png

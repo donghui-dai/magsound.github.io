@@ -97,12 +97,6 @@
   object-fit: contain;
 }
 
-// Department logo: make it white for better visibility on dark background
-.comp-logo-img {
-  filter: brightness(0) invert(1);
-  opacity: 0.9;
-}
-
 // Responsive adjustments
 @media screen and (max-width: 42em) {
   .header-buttons {
